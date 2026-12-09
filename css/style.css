@@ -15,11 +15,11 @@ html {
   box-sizing: border-box;
   font-size: 14px;
   --c1: #101717;
-  --c2: #1150ce;
-  --c3: #AAECFB;
+  --c2: #1253d6;
+  --c3: #86DCF0;
   --c4: #1591ff;
-  --c5: #f5d447;
-  --c6: #3DD1FF;
+  --c5: #ffcc34;
+  --c6: #1150ce;
   --c7: #2062e3;
   background-color: var(--c2);
   font-family: "Lexend Deca", sans-serif;
@@ -100,6 +100,9 @@ section {
   padding: 2em;
   flex: 1 1 auto;
 }
+section h2, section h3 {
+  color: var(--c5);
+}
 @media (max-width: 550px) {
   section {
     padding: 1em;
@@ -117,6 +120,7 @@ body {
     padding: 0;
     display: flex;
     align-items: flex-start;
+    flex-wrap: wrap;
   }
   body #header {
     position: sticky;
@@ -143,6 +147,7 @@ body {
   #header {
     position: sticky;
     top: 0;
+    flex: 0 1 auto;
   }
 }
 #header .logo {
@@ -171,6 +176,7 @@ body {
 }
 @media (max-width: 1500px) {
   #header .content-wrapper {
+    padding-left: 1rem;
     width: 100%;
     flex-direction: row;
     gap: 1.5rem;
@@ -179,6 +185,7 @@ body {
 }
 @media (max-width: 850px) {
   #header .content-wrapper {
+    padding-left: 0;
     flex-direction: column;
     justify-content: center;
     align-content: center;
@@ -188,7 +195,7 @@ body {
 #header .links {
   display: flex;
   flex-direction: column;
-  gap: 1em;
+  gap: 1.2em;
   min-width: 160px;
   flex-wrap: wrap;
   align-items: center;
@@ -263,6 +270,7 @@ body {
   padding-top: 4em;
   background-attachment: scroll;
   overflow-y: scroll;
+  flex: 1 1 50%;
 }
 #main .content-wrapper {
   max-width: var(--width-calc-right);
@@ -452,6 +460,12 @@ body {
     max-height: 100% !important;
     flex: 1 1 auto !important;
   }
+}
+
+#footer {
+  padding: 0em 5em;
+  padding-bottom: 7em;
+  flex-basis: 100%;
 }
 
 @keyframes bolden {
