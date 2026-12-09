@@ -463,9 +463,12 @@ body {
 }
 
 #footer {
-  padding: 0em 5em;
+  padding: 2em 5em;
   padding-bottom: 7em;
   flex-basis: 100%;
+}
+#footer p {
+  text-align: end;
 }
 
 @keyframes bolden {
